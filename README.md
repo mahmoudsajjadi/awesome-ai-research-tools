@@ -57,6 +57,7 @@ flowchart TD
 
 Tools that replace brittle keyword queries with semantic vector search and claim extraction.
 
+- [AI Science Tracker](https://aisciencetracker.org/) — Free, open-source (CC BY 4.0) catalog of source-linked scientific results enabled by AI, with evidence levels, open research questions from recent papers, CSV/JSON/API exports and a read-only MCP server.
 - [Consensus](https://consensus.app/) — AI search engine extracting empirical consensus and findings directly from peer-reviewed scientific papers.
 - [Elicit](https://elicit.com/) — AI research assistant using language models to automate literature reviews, synthesize summaries, and extract structured data columns from PDFs.
 - [JournalCompass](https://journalcompass.com/) — Free bilingual journal search and AI matcher covering 43,499 journals, with CAS rankings, impact factors, review times, and APCs.
