@@ -143,6 +143,7 @@ Agents that autonomously search the web, formulate hypotheses, and draft literat
 - [ChemCrow](https://github.com/ur-whitelab/chemcrow-public) — Chemistry-focused agent integrating computational chemistry tools and synthesis planning.
 - [Agon](https://github.com/AutoResearch-Factory/Agon) — Open-source (MIT) Claude Code plugin that runs multi-agent research loops from a bare topic to running experiments. It uses 18 reusable roles and has run in 10+ research fields without code changes.
 - [AutoSR](https://autosr.app/) — Free web app and open-source (MIT) [Claude Code plugin](https://github.com/AutoResearch-Factory/AutoSR) for symbolic regression, where proposer and reviewer agents search over research states. It recovered three cp3-bench equations that no published system had solved ([paper](https://arxiv.org/abs/2608.16876)).
+- [TheoremOS](https://github.com/HuggingMath/theorem-os) — [OSS] Lean 4 workbench and Linux CLI for running proof agents and checking candidates against the original formal statements. A preset replay shows a failed candidate, its repair, and the final checks without a model API key.
 
 ---
 
