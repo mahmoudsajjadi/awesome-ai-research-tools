@@ -93,6 +93,7 @@ Accelerate comprehension of mathematical formulations, dense methodology section
 
 Tools crafted specifically for LaTeX workflows, BibTeX sanitization, and scholarly English editing.
 
+- [Bibby AI](https://trybibby.com/) — Freemium browser-based LaTeX editor with AI drafting, citation search across scholarly databases, and BibTeX validation for research manuscripts.
 - [LaTeX-OCR (pix2tex)](https://github.com/lukas-blecher/LaTeX-OCR) — Open-source deep learning tool converting images and screen clippings of math equations into clean LaTeX code.
 - [Paperpal](https://paperpal.com/) — Academic editing engine trained on millions of peer-reviewed articles to fix syntax, phrasing, and academic tone.
 - [Writefull](https://www.writefull.com/) — AI proofreader and sentence palette tailored for research manuscripts and Overleaf integration.
