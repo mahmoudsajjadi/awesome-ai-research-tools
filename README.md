@@ -48,6 +48,7 @@ flowchart TD
 - [Paper-to-Code & Reproducibility](#-paper-to-code--reproducibility)
 - [Scientific Diagrams & Data Visualization](#-scientific-diagrams--data-visualization)
 - [Autonomous Research Agents](#-autonomous-research-agents)
+- [End-to-End Research Systems](#-end-to-end-research-systems)
 - [Comparison Matrix](#-tool-comparison-matrix)
 - [Contributing](#-contributing)
 
@@ -149,6 +150,14 @@ Agents that autonomously search the web, formulate hypotheses, and draft literat
 - [AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha) — Open-source (MIT) Claude Code plugin for quantitative alpha research. A proposer agent builds factor candidates, and an adversarial reviewer reruns the evaluation and can veto them; 17 of 60 WorldQuant BRAIN submissions reached SPECTACULAR ([paper](https://arxiv.org/abs/2608.11250)).
 - [Orkas](https://github.com/Orkas-AI/Orkas) — [OSS] MIT-licensed desktop workspace for macOS and Windows. Its DeepResearcher agent gathers source material and drafts auditable research reports with source references and flagged contradictions for manual review.
 - [Researchzy](https://researchzy.com/) — Freemium research agent that works on its own cloud machine: it searches 250 million papers, reads the full texts, runs the statistics or meta-analysis, and drafts the write-up. AI Search screens papers against explicit criteria, and AI Survey turns them into a cited literature review.
+
+---
+
+## 🧪 End-to-End Research Systems
+
+Hosted or packaged systems that connect a research direction to literature, experiments and a manuscript, rather than only a literature review.
+
+- [AutoResearch](https://autoresearch.me/en/) — Hosted end-to-end research system that starts from a research direction and connects literature exploration, testable ideas, model implementation, GPU experiments and manuscript drafting; private beta with administrator approval, 5,000 starter credits, and unpublished pricing. Distinct from karpathy/autoresearch.
 
 ---
 
