@@ -247,6 +247,7 @@ Authored and co-authored by [**Mahmoud Sajjadi**](https://scholar.google.com/cit
 - **[awesome-ai-tools](https://github.com/mahseema/awesome-ai-tools)** — Comprehensive directory of top AI tools across productivity, development, and research.
 - **[awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)** — Prompt templates and workflows for academic manuscript polishing.
 - **[0x11c11e/awesome-ai-research-tools](https://github.com/0x11c11e/awesome-ai-research-tools)** — Peer index of research assistants and open scholarly APIs.
+- **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)** — [OSS] Free, MIT-licensed dataset of free LLM, embedding and speech API tiers; each provider entry is dated and links the provider's docs, so researchers can run experiments without a paid key and check a free tier's terms first.
 
 ---
 
