@@ -159,6 +159,7 @@ Agents that autonomously search the web, formulate hypotheses, and draft literat
 
 Hosted or packaged systems that connect a research direction to literature, experiments and a manuscript, rather than only a literature review.
 
+- [AION](https://github.com/ztxtech/aion) — [OSS] MIT-licensed time-series research harness that checks forecast origins, sample overlap and leakage, runs experiments through Orca workers and requires independent review; install with Node.js 20+ via `npx @ztxtech/aion init` after setting up Magpie and Orca.
 - [AutoResearch](https://autoresearch.me/en/) — Hosted end-to-end research system that starts from a research direction and connects literature exploration, testable ideas, model implementation, GPU experiments and manuscript drafting; private beta with administrator approval, 5,000 starter credits, and unpublished pricing. Distinct from karpathy/autoresearch.
 
 ---
