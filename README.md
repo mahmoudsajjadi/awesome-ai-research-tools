@@ -134,6 +134,7 @@ Create publication-ready figures, graphical abstracts, and architectural workflo
 
 - [BioRender](https://www.biorender.com/) — Web platform for building standardized scientific figures, biological pathways, and medical illustrations.
 - [BioIcons](https://bioicons.com/) — Free, open-source library of vector scientific illustrations (SVG) under permissive open licenses.
+- [DataLumio](https://datalumio.co/) — Freemium web app that turns CSV or Excel study data into charts, descriptive statistics and plain-English summaries, and codes interview transcripts or open-ended survey answers into themes, so survey and thesis projects can be analysed without SPSS or code.
 - [Mermaid.js](https://mermaid.js.org/) — Markdown-inspired diagramming tool rendering flowcharts, state diagrams, and sequences directly in code repositories.
 - [Excalidraw](https://excalidraw.com/) — Virtual collaborative whiteboard for sketching intuitive system architectures and paper overview figures.
 
