@@ -61,6 +61,7 @@ Tools that replace brittle keyword queries with semantic vector search and claim
 - [AI Science Tracker](https://aisciencetracker.org/) — Free, open-source (CC BY 4.0) catalog of source-linked scientific results enabled by AI, with evidence levels, open research questions from recent papers, CSV/JSON/API exports and a read-only MCP server.
 - [Consensus](https://consensus.app/) — AI search engine extracting empirical consensus and findings directly from peer-reviewed scientific papers.
 - [Elicit](https://elicit.com/) — AI research assistant using language models to automate literature reviews, synthesize summaries, and extract structured data columns from PDFs.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — [OSS] Free, CC BY 4.0 multilingual clinical knowledge hub featuring five `SKILL.md` research/evidence skills, a zero-auth read-only Remote MCP server (11 medical and calculator tools), and a Zenodo-archived reference (`10.5281/zenodo.25181432`).
 - [JournalCompass](https://journalcompass.com/) — Free bilingual journal search and AI matcher covering 43,499 journals, with CAS rankings, impact factors, review times, and APCs.
 - [Knowra](https://knowra.app/) — Research intelligence layer that sends weekly or monthly briefings audited against the original papers, with full-text paper screening and arXiv and OpenAlex search. [Freemium]
 - [Semantic Scholar](https://www.semanticscholar.org/) — Free, AI-backed academic search engine providing citation velocity, influential citations, and automatic TLDRs.
