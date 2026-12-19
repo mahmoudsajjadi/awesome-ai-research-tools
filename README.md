@@ -85,6 +85,7 @@ Interactive visualization engines to explore academic ancestry, co-citations, an
 Accelerate comprehension of mathematical formulations, dense methodology sections, and supplemental proofs.
 
 - [NotebookLM](https://notebooklm.google/) — Grounded research notebook designed to synthesize multi-source PDFs, extract cross-document citations, and generate structured audio discussions.
+- [OpiCalc Research](https://www.opicalc.com/research) — Freemium biomedical research workspace with AI-assisted PDF chat and tools for planning research studies.
 - [SciSpace](https://scispace.com/) — Interactive paper reader providing highlighted explanations for math formulas, complex tables, and domain jargon.
 - [ChatPDF](https://www.chatpdf.com/) — Fast, zero-friction conversational interface for querying single research PDFs.
 - [Explainpaper](https://www.explainpaper.com/) — Highlight confusing scientific prose to generate instant plain-English explanations.
