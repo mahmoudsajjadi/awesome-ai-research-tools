@@ -126,6 +126,7 @@ Bridging the gap between theoretical algorithms and working implementations.
 - [Hugging Face Papers](https://huggingface.co/papers) — Daily trending machine learning papers curated by the community with integrated model weights and demo Spaces.
 - [Zenodo](https://zenodo.org/) — CERN-backed open repository generating permanent DOIs for research datasets, codebases, and artifacts.
 - [Code Ocean](https://codeocean.com/) — Cloud-based computational reproducibility platform executing self-contained compute capsules.
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) — [OSS] Apache-2.0 command-line tool that checks archive integrity and supported signatures in exported AI evaluation evidence. Researchers can replay its verification checks on a public conformance corpus.
 - [PACE (Parity-Aware Compute Evaluation)](https://github.com/mahmoudsajjadi/pace) — Open-source CLI, audited contrast ledger, and [PACE Studio](https://huggingface.co/spaces/sajjadi/pace-studio) workbench for compute-matched multi-agent LLM evaluation ([Hugging Face Paper](https://huggingface.co/papers/2611.17610)).
 
 ---
