@@ -140,6 +140,7 @@ Create publication-ready figures, graphical abstracts, and architectural workflo
 - [DataLumio](https://datalumio.co/) — Freemium web app that turns CSV or Excel study data into charts, descriptive statistics and plain-English summaries, and codes interview transcripts or open-ended survey answers into themes, so survey and thesis projects can be analysed without SPSS or code.
 - [Mermaid.js](https://mermaid.js.org/) — Markdown-inspired diagramming tool rendering flowcharts, state diagrams, and sequences directly in code repositories.
 - [Excalidraw](https://excalidraw.com/) — Virtual collaborative whiteboard for sketching intuitive system architectures and paper overview figures.
+- [PaperBanana](https://paper-banana.org/scientific-figure-generator) — Freemium web app that drafts mechanism diagrams, methodology pipelines and charts from a text description, and can convert a figure to editable SVG for correction in a vector editor.
 
 ---
 
