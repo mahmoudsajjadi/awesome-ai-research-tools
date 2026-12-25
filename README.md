@@ -101,6 +101,7 @@ Tools crafted specifically for LaTeX workflows, BibTeX sanitization, and scholar
 - [Bibby AI](https://trybibby.com/) — Freemium browser-based LaTeX editor with AI drafting, citation search across scholarly databases, and BibTeX validation for research manuscripts.
 - [LaTeX-OCR (pix2tex)](https://github.com/lukas-blecher/LaTeX-OCR) — Open-source deep learning tool converting images and screen clippings of math equations into clean LaTeX code.
 - [Paperpal](https://paperpal.com/) — Academic editing engine trained on millions of peer-reviewed articles to fix syntax, phrasing, and academic tone.
+- [Research Partner](https://github.com/mhngu23/research-partner-agent) — [OSS] MIT-licensed self-hosted Discord and Slack bot that reviews a research group member's own paper draft (PDF, Word, LaTeX zip or GitHub link) with a location for every finding. It looks up each cited reference in Crossref, DataCite, OpenAlex and arXiv and needs the owner's own Claude login or API key.
 - [Writefull](https://www.writefull.com/) — AI proofreader and sentence palette tailored for research manuscripts and Overleaf integration.
 - [Mathpix Snip](https://mathpix.com/) — Industry standard for extracting LaTeX math, markdown, tables, and chemical structures from images and PDFs.
 - [Overleaf Toolkit](https://www.overleaf.com/) — Cloud LaTeX editor supporting Git bridges and automated compilation checks.
