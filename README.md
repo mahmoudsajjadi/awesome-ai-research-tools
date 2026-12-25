@@ -99,6 +99,7 @@ Tools crafted specifically for LaTeX workflows, BibTeX sanitization, and scholar
 
 - [Alfred Scholar](https://www.alfredscholar.com/) — Freemium research workspace combining source-cited Q&A across uploaded papers, eight academic research agents, and a live LaTeX manuscript editor with scholarly reference verification (200 free credits/month).
 - [Bibby AI](https://trybibby.com/) — Freemium browser-based LaTeX editor with AI drafting, citation search across scholarly databases, and BibTeX validation for research manuscripts.
+- [CheckYourDraft](https://checkyourdraft.com/) — Freemium reference checker that verifies the citations in a thesis or paper against eight scholarly databases, flags hallucinated or outdated references, and reviews AI-written passages sentence by sentence (free scan; one-time payment for the full report).
 - [LaTeX-OCR (pix2tex)](https://github.com/lukas-blecher/LaTeX-OCR) — Open-source deep learning tool converting images and screen clippings of math equations into clean LaTeX code.
 - [Paperpal](https://paperpal.com/) — Academic editing engine trained on millions of peer-reviewed articles to fix syntax, phrasing, and academic tone.
 - [Writefull](https://www.writefull.com/) — AI proofreader and sentence palette tailored for research manuscripts and Overleaf integration.
