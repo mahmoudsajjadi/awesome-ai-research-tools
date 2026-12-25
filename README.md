@@ -116,6 +116,7 @@ Ensure absolute reproducibility of model runs, hyperparameter sweeps, and comput
 - [MLflow](https://mlflow.org/) — Open-source platform managing the full ML lifecycle including experimentation, reproducibility, and deployment.
 - [ClearML](https://clear.ml/) — Open-source suite for experiment management, orchestration, data versioning, and remote GPU scheduling.
 - [DVC (Data Version Control)](https://dvc.org/) — Git-native data version control and pipeline management for machine learning datasets.
+- [MartLLM](https://martllm.com/docs/quickstart) — [Paid] Hosted gateway to 1,400+ chat, image, video, speech and music models on one OpenAI- or Anthropic-compatible endpoint, which quotes a hard price ceiling for each call before it runs so a frozen model id and its cost can both be stated in a methods section.
 
 ---
 
@@ -183,6 +184,7 @@ Hosted or packaged systems that connect a research direction to literature, expe
 | **Weights & Biases** | Experiment logging & metrics | MLOps | Freemium (Core) | ✅ (Local/Self-host) | Freemium |
 | **MLflow** | Experiment tracking & models | MLOps | ✅ | ✅ | Free / Open Source |
 | **Papers with Code** | SOTA benchmarks & paper repos | Reproducibility | ✅ | ❌ | Free |
+| **MartLLM** | Pinned-model inference with quoted cost | MLOps | ❌ | ❌ | Paid |
 | **STORM** | Automated deep literature reports | Autonomous | ✅ | ✅ | Free / Open Source |
 | **ChemCrow** | Chemistry synthesis & planning | Autonomous | ✅ | ✅ | Free / Open Source |
 | **Elicit** | Structured paper data extraction | Discovery | ❌ | ❌ | Freemium |
