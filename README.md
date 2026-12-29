@@ -69,6 +69,7 @@ Tools that replace brittle keyword queries with semantic vector search and claim
 - [Semantic Scholar](https://www.semanticscholar.org/) — Free, AI-backed academic search engine providing citation velocity, influential citations, and automatic TLDRs.
 - [Scite.ai](https://scite.ai/) — Smart citation index indicating whether citations support, mention, or contrast with target study findings.
 - [Undermind](https://www.undermind.ai/) — Deep exploration agent executing multi-step search loops to uncover obscure and hard-to-find papers.
+- [YouTube Transcript Scraper (Apify)](https://apify.com/johnvc/youtubetranscripts) — Returns timestamped transcripts of YouTube lectures, talks and interviews as JSON through an API or MCP, so recorded talks can be searched and quoted alongside papers. [Freemium]
 
 ---
 
