@@ -101,6 +101,7 @@ Accelerate comprehension of mathematical formulations, dense methodology section
 
 Tools crafted specifically for LaTeX workflows, BibTeX sanitization, and scholarly English editing.
 
+- [Acurio](https://acurio.ch/en) — Freemium citation checker that compares each claim in a thesis or paper (Word, PDF, LaTeX) with the uploaded source PDFs and shows the matching passage and page; the reference existence and retraction check is free (one-time payment for larger documents).
 - [Alfred Scholar](https://www.alfredscholar.com/) — Freemium research workspace combining source-cited Q&A across uploaded papers, eight academic research agents, and a live LaTeX manuscript editor with scholarly reference verification (200 free credits/month).
 - [Bibby AI](https://trybibby.com/) — Freemium browser-based LaTeX editor with AI drafting, citation search across scholarly databases, and BibTeX validation for research manuscripts.
 - [CheckYourDraft](https://checkyourdraft.com/) — Freemium reference checker that verifies the citations in a thesis or paper against eight scholarly databases, flags hallucinated or outdated references, and reviews AI-written passages sentence by sentence (free scan; one-time payment for the full report).
