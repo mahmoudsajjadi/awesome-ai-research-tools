@@ -58,6 +58,7 @@ flowchart TD
 
 Tools that replace brittle keyword queries with semantic vector search and claim extraction.
 
+- [AI K-Stock Data](https://aikstockdata.com/en/api) — [OSS] Free, keyless public dataset, JSON/CSV API, and remote Streamable HTTP MCP server (`https://mcp.aikstockdata.com/mcp`) for empirical Korean equity and corporate-disclosure research across KOSPI, KOSDAQ, and KONEX: T+1 settled FSC closing prices, minute-stamped DART filings, periodic earnings, and post-filing price-path tables (MIT code; non-commercial data use with attribution; no live quotes or ETFs).
 - [AI Science Tracker](https://aisciencetracker.org/) — Free, open-source (CC BY 4.0) catalog of source-linked scientific results enabled by AI, with evidence levels, open research questions from recent papers, CSV/JSON/API exports and a read-only MCP server.
 - [Consensus](https://consensus.app/) — AI search engine extracting empirical consensus and findings directly from peer-reviewed scientific papers.
 - [Elicit](https://elicit.com/) — AI research assistant using language models to automate literature reviews, synthesize summaries, and extract structured data columns from PDFs.
