@@ -274,6 +274,7 @@ Authored and co-authored by [**Mahmoud Sajjadi**](https://scholar.google.com/cit
 - **[awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing)** — Prompt templates and workflows for academic manuscript polishing.
 - **[0x11c11e/awesome-ai-research-tools](https://github.com/0x11c11e/awesome-ai-research-tools)** — Peer index of research assistants and open scholarly APIs.
 - **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub)** — [OSS] Free, MIT-licensed dataset of free LLM, embedding and speech API tiers; each provider entry is dated and links the provider's docs, so researchers can run experiments without a paid key and check a free tier's terms first.
+- **[LabBench Index](https://labbench-index.vercel.app/)** — Directory of STEM research writing, LaTeX, citation, developer AI, and MCP tools, with pricing and free-tier limits compiled from official sources, plus tool comparisons and workflow answers.
 
 ---
 
